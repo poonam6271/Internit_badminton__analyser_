@@ -51,8 +51,7 @@ An interactive dashboard was built in Power BI to visualize the findings from th
 * **Trend Charts:** Line charts showing accident trends over time.
 * **Breakdown Analysis:** Donut charts filtering data by weather, light conditions, and vehicle types.
 
-**(Placeholder for your Dashboard Screenshot)**
-![Dashboard Screenshot](https://i.imgur.com/gKj6Z8e.png)
+
 
 ---
 
@@ -62,4 +61,5 @@ An interactive dashboard was built in Power BI to visualize the findings from th
 2.  **Load Data:** Import the `.csv` files from the `/data` folder into your database.
 3.  **Run Analysis:** Execute the queries in `sql_analysis/2_analysis_queries.sql` to see the analysis.
 4.  **Visualize:** Follow the guide in the `power_bi_guide/` folder to build the dashboard yourself.
+
 
