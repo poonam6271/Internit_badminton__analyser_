@@ -13,7 +13,7 @@ This project analyzes road accident data in Delhi to identify high-risk areas (h
 
 ## 🛠️ Tools & Technologies
 
-* **Database:** PostgreSQL (or any standard SQL database)
+* **Database:** MYSQL (or any standard SQL database)
 * **Data Analysis:** SQL
 * **Data Visualization:** Power BI
 * **Version Control:** Git & GitHub
@@ -61,5 +61,6 @@ An interactive dashboard was built in Power BI to visualize the findings from th
 2.  **Load Data:** Import the `.csv` files from the `/data` folder into your database.
 3.  **Run Analysis:** Execute the queries in `sql_analysis/2_analysis_queries.sql` to see the analysis.
 4.  **Visualize:** Follow the guide in the `power_bi_guide/` folder to build the dashboard yourself.
+
 
 
