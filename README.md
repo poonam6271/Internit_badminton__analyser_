@@ -54,13 +54,14 @@ An interactive dashboard was built in Power BI to visualize the findings from th
 
 
 ---
-
+*conclusion
 ## 🚀 How to Use This Project
 
 1.  **Set up Database:** Use the `sql_analysis/1_schema_creation.sql` script to create tables in your SQL database.
 2.  **Load Data:** Import the `.csv` files from the `/data` folder into your database.
 3.  **Run Analysis:** Execute the queries in `sql_analysis/2_analysis_queries.sql` to see the analysis.
 4.  **Visualize:** Follow the guide in the `power_bi_guide/` folder to build the dashboard yourself.
+
 
 
 
